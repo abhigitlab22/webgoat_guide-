@@ -24,8 +24,6 @@ first thing that all hackers claim.*
 
 # Installation instructions:
 
-For more details check [the Contribution guide](/CONTRIBUTING.md)
-
 ## 1. Run using Docker
 
 Already have a browser and ZAP and/or Burp installed on your machine in this case you can run the WebGoat image directly using Docker.
