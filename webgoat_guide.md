@@ -115,7 +115,7 @@ Then browse to `http://localhost:8082/WebGoat`.
 9.  Compare the two responses and explain what the server received and
     returned.
 
-**Viva wording:** "I captured the normal request in Burp HTTP history,
+"I captured the normal request in Burp HTTP history,
 inspected its method and parameters, and compared the response with the
 controlled lesson request."
 
@@ -134,7 +134,7 @@ controlled lesson request."
 10. Record whether the server accepted or rejected it.
 11. Explain why important validation must happen server-side.
 
-**Viva wording:** "I inspected the form and submitted payload, then used
+"I inspected the form and submitted payload, then used
 the lesson's controlled test to check whether the server repeated the
 validation."
 
@@ -154,7 +154,7 @@ validation."
 10. Explain the mitigation, such as rate limiting, safe reset tokens,
     and strong password hashing.
 
-**Viva wording:** "I used the supplied test account, captured the login
+"I used the supplied test account, captured the login
 or recovery request, and compared the responses required by the
 exercise."
 
@@ -175,7 +175,7 @@ exercise."
 9.  Explain `Secure`, `HttpOnly`, and `SameSite`.
 10. Do not use another person's session or test a real account.
 
-**Viva wording:** "I inspected my own lab session cookie and observed
+"I inspected my own lab session cookie and observed
 how it was used between requests and handled at logout."
 
 ### 5.5 Broken access control / IDOR
@@ -196,7 +196,7 @@ how it was used between requests and handled at logout."
 11. Explain that the server must verify ownership or permission for
     every record.
 
-**Viva wording:** "I captured the request for my sample record,
+"I captured the request for my sample record,
 identified its ID, and used the other lesson-provided sample ID in
 Repeater to check whether the server enforced ownership."
 
@@ -218,7 +218,7 @@ Repeater to check whether the server enforced ownership."
 10. Explain how parameterised queries keep data separate from SQL
     instructions.
 
-**Viva wording:** "I identified the input used by the sample query,
+"I identified the input used by the sample query,
 compared normal input with the lesson's controlled test, and observed
 whether the query behaviour changed."
 
@@ -238,7 +238,7 @@ whether the query behaviour changed."
 10. Explain context-aware output encoding and safe DOM methods such as
     `textContent`.
 
-**Viva wording:** "I entered the lesson's harmless test value, observed
+"I entered the lesson's harmless test value, observed
 where it appeared, and inspected the DOM and response to identify the
 XSS category."
 
@@ -256,7 +256,7 @@ XSS category."
 8.  Record whether the request was accepted or rejected.
 9.  Explain anti-CSRF tokens and appropriate cookie settings.
 
-**Viva wording:** "I inspected the normal state-changing request and
+"I inspected the normal state-changing request and
 checked how the application verified that it came from its own
 interface."
 
@@ -275,7 +275,7 @@ interface."
 10. Explain why safe library functions and separated arguments are
     preferred over constructing shell commands.
 
-**Viva wording:** "I traced the lesson input to the system-operation
+"I traced the lesson input to the system-operation
 feature and used its bounded test case to observe how the input was
 handled."
 
@@ -296,7 +296,7 @@ handled."
 11. Explain canonical path validation and restricting access to an
     approved base directory.
 
-**Viva wording:** "I identified the file path parameter and compared the
+"I identified the file path parameter and compared the
 normal sample with the lesson's controlled test to check the directory
 boundary."
 
@@ -316,7 +316,7 @@ boundary."
     third-party addresses.
 10. Explain destination allow-lists and outbound network restrictions.
 
-**Viva wording:** "I identified the URL supplied to the server, used the
+"I identified the URL supplied to the server, used the
 lesson's approved target, and observed the server-side request result."
 
 ### 5.12 Open redirect
@@ -334,7 +334,7 @@ lesson's approved target, and observed the server-side request result."
     exercise.
 10. Explain relative paths and allow-lists of trusted destinations.
 
-**Viva wording:** "I inspected the redirect parameter and compared the
+"I inspected the redirect parameter and compared the
 approved destination with the lesson's controlled test."
 
 ### 5.13 XML / XPath injection
@@ -351,7 +351,7 @@ approved destination with the lesson's controlled test."
     meaning.
 10. Describe safe query APIs and secure XML parser configuration.
 
-**Viva wording:** "I located where input entered the XML or XPath
+"I located where input entered the XML or XPath
 expression and compared the normal sample with the controlled lesson
 test."
 
@@ -371,7 +371,7 @@ test."
     markup.
 11. Explain why `textContent` and safe DOM methods are preferred.
 
-**Viva wording:** "I traced the JSON value into the browser code and
+"I traced the JSON value into the browser code and
 inspected the DOM operation that displayed it."
 
 ### 5.15 Password hashing and cryptographic checks
@@ -389,7 +389,7 @@ inspected the DOM operation that displayed it."
 9.  Never use real passwords or upload password databases to online
     cracking services.
 
-**Viva wording:** "I followed the sample values to understand how a
+"I followed the sample values to understand how a
 password hash is verified and why a unique salt is used."
 
 ### 5.16 Timing attacks and side channels
@@ -404,7 +404,7 @@ password hash is verified and why a unique salt is used."
 8.  Record whether a consistent timing difference is demonstrated.
 9.  Explain why constant-time comparison is important for secrets.
 
-**Viva wording:** "I repeated the timing measurements, compared the
+"I repeated the timing measurements, compared the
 patterns, and considered noise before interpreting the result."
 
 ### 5.17 HTTP parameter pollution
@@ -421,7 +421,7 @@ patterns, and considered noise before interpreting the result."
 10. Explain why inconsistent parsing across components can cause
     security issues.
 
-**Viva wording:** "I compared the normal request with the lesson's
+"I compared the normal request with the lesson's
 repeated-parameter request and observed how the application interpreted
 the values."
 
@@ -438,7 +438,7 @@ the values."
 8.  Compare it with the lesson objective and record what was sent.
 9.  Do not send private information or target external systems.
 
-**Viva wording:** "I triggered the lesson action in WebGoat and checked
+"I triggered the lesson action in WebGoat and checked
 the corresponding message or request in WebWolf."
 
 ## 6. File-upload challenge (only if present in your version)
@@ -481,7 +481,7 @@ upload is not automatically executed as PHP. Do not upload a PHP web
 shell or command-execution script. Use harmless files and the actual
 local lesson workflow.
 
-**Viva wording:** "I uploaded a harmless test file, inspected the
+"I uploaded a harmless test file, inspected the
 multipart request in Burp, and checked the response and file handling. I
 then explained the upload controls."
 
@@ -500,33 +500,23 @@ then explained the upload controls."
 11. Screenshot with passwords, cookies, tokens, and personal data
     hidden.
 
-### First-person viva template
-
-> "I performed the test in my authorised local WebGoat environment.
-> First, I opened the lesson and performed the normal action. I used
-> \[Burp Proxy / Repeater / Developer Tools\] to inspect the request and
-> identify \[field or parameter\]. Next, I followed the lesson's
-> controlled test and changed \[test value\]. The application responded
-> by \[exact observed result\]. This demonstrated \[vulnerability and
-> root cause\]. The possible impact is \[realistic impact\]. The
-> recommended fix is \[mitigation\]."
 
 Replace the brackets with what you personally observed. Do not claim an
 exploit succeeded unless you verified it in your lab.
 
 ## 8. Burp Suite terms
 
-  Term           Meaning
+  Term   |        Meaning
   -------------- ------------------------------------------------
-  Proxy          Captures browser traffic routed through Burp.
-  Intercept      Pauses a request or response.
-  HTTP history   Lists captured requests and responses.
-  Repeater       Resends a request after controlled edits.
-  Parameters     Values in a URL, form, or request body.
-  Headers        Metadata in a request or response.
-  Cookies        Browser-stored values often used for sessions.
-  Response       Data returned by the server.
-  Status code    Numeric result such as 200, 302, 400, or 403.
+  Proxy   |       Captures browser traffic routed through Burp.
+  Intercept|      Pauses a request or response.
+  HTTP history |   Lists captured requests and responses.
+  Repeater     |  Resends a request after controlled edits.
+  Parameters    | Values in a URL, form, or request body.
+  Headers  |Metadata in a request or response.
+  Cookies   |     Browser-stored values often used for sessions.
+  Response   |    Data returned by the server.
+  Status code  |  Numeric result such as 200, 302, 400, or 403.
 
 ## 9. Troubleshooting
 
